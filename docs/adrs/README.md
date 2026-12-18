@@ -24,7 +24,7 @@ Reconstrução das decisões arquiteturais da Horalis de 2019 a 2025, a partir d
 
 ```mermaid
 flowchart LR
-    ADR005 -- amends --> ADR003
+    ADR005 -- supersedes --> ADR003
     ADR011 -- supersedes --> ADR002
     ADR009 -- supersedes --> ADR004
     ADR011 -- depends on --> ADR010
@@ -34,7 +34,7 @@ flowchart LR
     ADR009 -- relates to --> ADR008
 ```
 
-As relações declaradas nos metadados das ADRs são exatamente as do diagrama acima: ADR-005 emenda ADR-003; ADR-011 substitui ADR-002 e depende de ADR-010; ADR-009 substitui ADR-004; ADR-006 se relaciona com ADR-005; ADR-013 se relaciona com ADR-006; ADR-007 se relaciona com ADR-002; ADR-009 se relaciona com ADR-008.
+As relações declaradas nos metadados das ADRs são exatamente as do diagrama acima: ADR-005 substitui ADR-003; ADR-011 substitui ADR-002 e depende de ADR-010; ADR-009 substitui ADR-004; ADR-006 se relaciona com ADR-005; ADR-013 se relaciona com ADR-006; ADR-007 se relaciona com ADR-002; ADR-009 se relaciona com ADR-008.
 
 ## Candidatos avaliados que não viraram ADR
 
