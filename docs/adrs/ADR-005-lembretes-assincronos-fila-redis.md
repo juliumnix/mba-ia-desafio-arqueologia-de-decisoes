@@ -2,7 +2,7 @@
 
 - **Status:** Accepted
 - **Data:** 2020-02-12
-- **Amends:** [ADR-003](ADR-003-lembrete-sincrono-por-email.md)
+- **Supersedes:** [ADR-003](ADR-003-lembrete-sincrono-por-email.md)
 
 ## Contexto
 
