@@ -2,7 +2,7 @@
 
 - **Status:** Accepted
 - **Data:** 2023-09-12
-- **Relates to:** [ADR-006](ADR-006-interface-canal-lembrete-sms.md)
+- **Amends:** [ADR-006](ADR-006-interface-canal-lembrete-sms.md)
 
 ## Contexto
 
