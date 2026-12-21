@@ -28,13 +28,14 @@ flowchart LR
     ADR011 -- supersedes --> ADR002
     ADR009 -- supersedes --> ADR004
     ADR011 -- depends on --> ADR010
+    ADR010 -- relates to --> ADR011
     ADR006 -- relates to --> ADR005
-    ADR013 -- relates to --> ADR006
+    ADR013 -- amends --> ADR006
     ADR007 -- relates to --> ADR002
     ADR009 -- relates to --> ADR008
 ```
 
-As relações declaradas nos metadados das ADRs são exatamente as do diagrama acima: ADR-005 substitui ADR-003; ADR-011 substitui ADR-002 e depende de ADR-010; ADR-009 substitui ADR-004; ADR-006 se relaciona com ADR-005; ADR-013 se relaciona com ADR-006; ADR-007 se relaciona com ADR-002; ADR-009 se relaciona com ADR-008.
+As relações declaradas nos metadados das ADRs são exatamente as do diagrama acima: ADR-005 substitui ADR-003; ADR-011 substitui ADR-002 e depende de ADR-010 (ADR-010 aponta de volta para ADR-011 como relacionada); ADR-009 substitui ADR-004; ADR-006 se relaciona com ADR-005; ADR-013 emenda ADR-006 (ADR-006 é emendada por ADR-013); ADR-007 se relaciona com ADR-002; ADR-009 se relaciona com ADR-008.
 
 ## Candidatos avaliados que não viraram ADR
 
